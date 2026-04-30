@@ -1,0 +1,16 @@
+node_modules/
+.env
+uploads/
+*.log
+*.err
+.DS_Store
+Thumbs.db
+*.tgz
+dist/
+build/
+.idea/
+.vscode/
+*.swp
+*.swo
+coverage/
+.nyc_output/
